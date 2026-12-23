@@ -1,0 +1,9 @@
+[project]
+name = "rti-citizen-assistant"
+version = "1.0.0"
+description = "Educational RTI hybrid RAG assistant"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[tool.uv]
+package = false
